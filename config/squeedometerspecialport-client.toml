@@ -1,0 +1,2 @@
+#turns off/on the Squeedometer (essentially the saved value of the ingame toggle keybind)
+enabled = true
